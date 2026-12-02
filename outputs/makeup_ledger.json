@@ -1,0 +1,1069 @@
+{
+  "seasons": {
+    "S2026Q1": {
+      "registration": {
+        "season": "S2026Q1",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q1",
+            "serial": "V1",
+            "classes": [
+              "东"
+            ],
+            "total": "4",
+            "face_digest": "1f86078d31a13ad7e20e754dc7c47fed6fbd23a1ba8273d75f0411d961be6a56",
+            "source_stations": [
+              "东站"
+            ],
+            "fragment_count": 1,
+            "superseded": false,
+            "note": "由 1 站 ['东站'] 的 1 片重建"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q1",
+            "serial": "V2",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "32fc45e2340ba97a7f8d8d19d7e83b2eeab08345621e9ffa9eb1353610071810",
+            "source_stations": [
+              "北站",
+              "西站"
+            ],
+            "fragment_count": 2,
+            "superseded": false,
+            "note": "由 2 站 ['北站', '西站'] 的 2 片重建"
+          }
+        ],
+        "pending": [],
+        "rejected": [],
+        "audit": [
+          "S2026Q1/V1: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q1/V2: 登记 2 片/2 站，券面核对目录通过"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q1",
+        "seals": [
+          {
+            "season": "S2026Q1",
+            "cls": "东",
+            "hours": "4",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q1",
+            "cls": "北",
+            "hours": "4",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q1",
+            "cls": "西",
+            "hours": "4",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [
+          "O-W-1"
+        ],
+        "class_hours": {
+          "东": "4",
+          "西": "4",
+          "北": "4"
+        }
+      },
+      "stage": "cleared",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        },
+        {
+          "stage": "cleared",
+          "note": "基准季清算完成"
+        }
+      ],
+      "receipt": {
+        "receipt_id": "RCP-S2026Q1-0a8afd61e2",
+        "season": "S2026Q1",
+        "transfers": [
+          {
+            "voucher": "V1",
+            "class": "东",
+            "hours": "4",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V2",
+            "class": "西",
+            "hours": "1",
+            "teacher": "师乙"
+          },
+          {
+            "voucher": "V2",
+            "class": "北",
+            "hours": "1",
+            "teacher": "师乙"
+          }
+        ],
+        "class_received": {
+          "东": "4",
+          "西": "1",
+          "北": "1"
+        },
+        "voucher_leftover": {
+          "V1": "0",
+          "V2": "0"
+        }
+      }
+    },
+    "S2026Q1R": {
+      "registration": {
+        "season": "S2026Q1R",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q1R",
+            "serial": "V1",
+            "classes": [
+              "东",
+              "西"
+            ],
+            "total": "4",
+            "face_digest": "27361ec7daf6bde3da82b5043f401fd21d70de4c534b546a2b3798015634bf49",
+            "source_stations": [
+              "东站"
+            ],
+            "fragment_count": 1,
+            "superseded": false,
+            "note": "由 1 站 ['东站'] 的 1 片重建"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q1R",
+            "serial": "V2",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "26fd85d7279621ba0c019db9de76a32be8d04297d2590adad9f098256117c399",
+            "source_stations": [
+              "西站"
+            ],
+            "fragment_count": 1,
+            "superseded": false,
+            "note": "由 1 站 ['西站'] 的 1 片重建"
+          }
+        ],
+        "pending": [],
+        "rejected": [],
+        "audit": [
+          "S2026Q1R/V1: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q1R/V2: 登记 1 片/1 站，券面核对目录通过"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q1R",
+        "seals": [
+          {
+            "season": "S2026Q1R",
+            "cls": "东",
+            "hours": "4",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q1R",
+            "cls": "北",
+            "hours": "4",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q1R",
+            "cls": "西",
+            "hours": "4",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [],
+        "class_hours": {
+          "东": "4",
+          "西": "4",
+          "北": "4"
+        }
+      },
+      "stage": "cleared",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        },
+        {
+          "stage": "cleared",
+          "note": "仅换 V1 适用班别，重算最优分配"
+        }
+      ],
+      "receipt": {
+        "receipt_id": "RCP-S2026Q1R-f7253aef12",
+        "season": "S2026Q1R",
+        "transfers": [
+          {
+            "voucher": "V1",
+            "class": "东",
+            "hours": "2",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V1",
+            "class": "西",
+            "hours": "2",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V2",
+            "class": "北",
+            "hours": "2",
+            "teacher": "师乙"
+          }
+        ],
+        "class_received": {
+          "东": "2",
+          "西": "2",
+          "北": "2"
+        },
+        "voucher_leftover": {
+          "V1": "0",
+          "V2": "0"
+        }
+      }
+    },
+    "S2026Q1H": {
+      "registration": {
+        "season": "S2026Q1H",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q1H",
+            "serial": "V1",
+            "classes": [
+              "东"
+            ],
+            "total": "4",
+            "face_digest": "540a85937bd8eb99dfa24cfb3ede2b42ba1d882f812242c17d6b975687a4c886",
+            "source_stations": [
+              "东站"
+            ],
+            "fragment_count": 1,
+            "superseded": false,
+            "note": "由 1 站 ['东站'] 的 1 片重建"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q1H",
+            "serial": "V2",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "517909b3590518d77a5f1ebc4f729d9626258363bdf8f7b1f7156d8166196615",
+            "source_stations": [
+              "西站"
+            ],
+            "fragment_count": 1,
+            "superseded": false,
+            "note": "由 1 站 ['西站'] 的 1 片重建"
+          }
+        ],
+        "pending": [],
+        "rejected": [],
+        "audit": [
+          "S2026Q1H/V1: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q1H/V2: 登记 1 片/1 站，券面核对目录通过"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q1H",
+        "seals": [
+          {
+            "season": "S2026Q1H",
+            "cls": "东",
+            "hours": "4",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q1H",
+            "cls": "北",
+            "hours": "1/2",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q1H",
+            "cls": "西",
+            "hours": "4",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [],
+        "class_hours": {
+          "东": "4",
+          "西": "4",
+          "北": "1/2"
+        }
+      },
+      "stage": "cleared",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        },
+        {
+          "stage": "cleared",
+          "note": "北班停课 1/2 刻"
+        }
+      ],
+      "receipt": {
+        "receipt_id": "RCP-S2026Q1H-89f38f0ca7",
+        "season": "S2026Q1H",
+        "transfers": [
+          {
+            "voucher": "V1",
+            "class": "东",
+            "hours": "4",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V2",
+            "class": "西",
+            "hours": "3/2",
+            "teacher": "师乙"
+          },
+          {
+            "voucher": "V2",
+            "class": "北",
+            "hours": "1/2",
+            "teacher": "师乙"
+          }
+        ],
+        "class_received": {
+          "东": "4",
+          "西": "3/2",
+          "北": "1/2"
+        },
+        "voucher_leftover": {
+          "V1": "0",
+          "V2": "0"
+        }
+      }
+    },
+    "S2026Q2": {
+      "registration": {
+        "season": "S2026Q2",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q2",
+            "serial": "V1",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "3",
+            "face_digest": "1e9d7f46871e3c28f04b2cb0cc3c9a0a42943d9b4341b6fa410606b5d86a709c",
+            "source_stations": [
+              "东站",
+              "西站"
+            ],
+            "fragment_count": 2,
+            "superseded": false,
+            "note": "由 2 站 ['东站', '西站'] 的 2 片重建"
+          }
+        ],
+        "pending": [
+          {
+            "identity": [
+              "S2026Q2",
+              "V2"
+            ],
+            "reason": "awaiting_replacement",
+            "fragment_count": 1,
+            "stations": [
+              "西站"
+            ],
+            "detail": "目录指定替换件 V3 尚在半途"
+          },
+          {
+            "identity": [
+              "S2026Q2",
+              "V3"
+            ],
+            "reason": "incomplete_fragments",
+            "fragment_count": 1,
+            "stations": [
+              "北站"
+            ],
+            "detail": "券面缺片，缺字段: classes,total"
+          }
+        ],
+        "rejected": [],
+        "audit": [
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "('S2026Q2', 'V3'): 目录在册但本季无碎片到达，不登记",
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "S2026Q2/V2: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q2/V3: 登记 3 片/1 站，券面核对目录通过",
+          "S2026Q2/V2: 被 V3 替代作废"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q2",
+        "seals": [
+          {
+            "season": "S2026Q2",
+            "cls": "东",
+            "hours": "2",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "1/3",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "西",
+            "hours": "2",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [
+          "O-N-1"
+        ],
+        "class_hours": {
+          "东": "2",
+          "西": "2",
+          "北": "1/3"
+        }
+      },
+      "stage": "cleared",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        },
+        {
+          "stage": "held",
+          "note": "替代件 V3 缺片，整季挂账等补件，不结清"
+        },
+        {
+          "stage": "cleared",
+          "note": "V3 补件到齐，V2 作废后清算"
+        }
+      ],
+      "registration_after_supplement": {
+        "season": "S2026Q2",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q2",
+            "serial": "V1",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "3",
+            "face_digest": "1e9d7f46871e3c28f04b2cb0cc3c9a0a42943d9b4341b6fa410606b5d86a709c",
+            "source_stations": [
+              "东站",
+              "西站"
+            ],
+            "fragment_count": 2,
+            "superseded": false,
+            "note": "由 2 站 ['东站', '西站'] 的 2 片重建"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q2",
+            "serial": "V2",
+            "classes": [
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "302aa7524dc169d72b12612a416544111c72af320103f17caf4bd8515efc0e3d",
+            "source_stations": [
+              "西站"
+            ],
+            "fragment_count": 1,
+            "superseded": true,
+            "note": "被 V3 按目录可验替代关系顶替"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q2",
+            "serial": "V3",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "9e80e21a51336038febeaa4de25b964eb30be1dbd47b0e63967cd35b2094a076",
+            "source_stations": [
+              "北站"
+            ],
+            "fragment_count": 3,
+            "superseded": false,
+            "note": "由 1 站 ['北站'] 的 3 片重建"
+          }
+        ],
+        "pending": [],
+        "rejected": [],
+        "audit": [
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "('S2026Q2', 'V3'): 目录在册但本季无碎片到达，不登记",
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "S2026Q2/V2: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q2/V3: 登记 3 片/1 站，券面核对目录通过",
+          "S2026Q2/V2: 被 V3 替代作废"
+        ]
+      },
+      "outage_after_supplement": {
+        "season": "S2026Q2",
+        "seals": [
+          {
+            "season": "S2026Q2",
+            "cls": "东",
+            "hours": "2",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "1/3",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "2/3",
+            "seal_id": "O-N-2",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "西",
+            "hours": "2",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [
+          "O-N-1"
+        ],
+        "class_hours": {
+          "东": "2",
+          "西": "2",
+          "北": "1"
+        }
+      },
+      "receipt": {
+        "receipt_id": "RCP-S2026Q2-7f289a48ac",
+        "season": "S2026Q2",
+        "transfers": [
+          {
+            "voucher": "V1",
+            "class": "东",
+            "hours": "2",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V1",
+            "class": "西",
+            "hours": "1",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V3",
+            "class": "西",
+            "hours": "1",
+            "teacher": "师乙"
+          },
+          {
+            "voucher": "V3",
+            "class": "北",
+            "hours": "1",
+            "teacher": "师乙"
+          }
+        ],
+        "class_received": {
+          "东": "2",
+          "西": "2",
+          "北": "1"
+        },
+        "voucher_leftover": {
+          "V1": "0",
+          "V3": "0"
+        }
+      }
+    },
+    "S2026Q3-EMPTY": {
+      "registration": null,
+      "outage": null,
+      "stage": "no_clearance",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        }
+      ]
+    },
+    "S2026Q3-NOCAT": {
+      "registration": null,
+      "outage": null,
+      "stage": "no_clearance",
+      "clearings": [],
+      "history": [
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        },
+        {
+          "stage": "no_clearance",
+          "note": "无可放行券（空目录清零或目录未验挂起）"
+        }
+      ]
+    }
+  },
+  "closed_receipts": [
+    {
+      "receipt_id": "RCP-S2026Q1-0a8afd61e2",
+      "season": "S2026Q1",
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "4",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "西",
+          "hours": "1",
+          "teacher": "师乙"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "1",
+          "teacher": "师乙"
+        }
+      ],
+      "class_received": {
+        "东": "4",
+        "西": "1",
+        "北": "1"
+      },
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      }
+    },
+    {
+      "receipt_id": "RCP-S2026Q1R-f7253aef12",
+      "season": "S2026Q1R",
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "2",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V1",
+          "class": "西",
+          "hours": "2",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "2",
+          "teacher": "师乙"
+        }
+      ],
+      "class_received": {
+        "东": "2",
+        "西": "2",
+        "北": "2"
+      },
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      }
+    },
+    {
+      "receipt_id": "RCP-S2026Q1H-89f38f0ca7",
+      "season": "S2026Q1H",
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "4",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "西",
+          "hours": "3/2",
+          "teacher": "师乙"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "1/2",
+          "teacher": "师乙"
+        }
+      ],
+      "class_received": {
+        "东": "4",
+        "西": "3/2",
+        "北": "1/2"
+      },
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      }
+    },
+    {
+      "receipt_id": "RCP-S2026Q2-3eaeffa89c",
+      "season": "S2026Q2",
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "1",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V1",
+          "class": "西",
+          "hours": "1",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V1",
+          "class": "北",
+          "hours": "1",
+          "teacher": "师甲"
+        }
+      ],
+      "class_received": {
+        "东": "1",
+        "西": "1",
+        "北": "1"
+      },
+      "voucher_leftover": {
+        "V1": "0"
+      }
+    },
+    {
+      "receipt_id": "RCP-S2026Q2-7f289a48ac",
+      "season": "S2026Q2",
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "2",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V1",
+          "class": "西",
+          "hours": "1",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V3",
+          "class": "西",
+          "hours": "1",
+          "teacher": "师乙"
+        },
+        {
+          "voucher": "V3",
+          "class": "北",
+          "hours": "1",
+          "teacher": "师乙"
+        }
+      ],
+      "class_received": {
+        "东": "2",
+        "西": "2",
+        "北": "1"
+      },
+      "voucher_leftover": {
+        "V1": "0",
+        "V3": "0"
+      }
+    }
+  ],
+  "receipt_index": {
+    "RCP-S2026Q1-0a8afd61e2": true,
+    "RCP-S2026Q1R-f7253aef12": true,
+    "RCP-S2026Q1H-89f38f0ca7": true,
+    "RCP-S2026Q2-3eaeffa89c": true,
+    "RCP-S2026Q2-7f289a48ac": true
+  }
+}

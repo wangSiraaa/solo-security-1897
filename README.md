@@ -51,6 +51,34 @@
 自适应方案相对保守方案多容纳 2 个访客发送时隙并降低发射功率，且保留了
 “歧义未消即收回”的安全回退。两方案结果都在 `outputs/verification_report.json` 可对照。
 
+## 三·补、补课券清算窗口（共享光路课室新增）
+
+三家分馆课室检修停开，教师按正有理数刻捐出授课时间。新增一套**独立清算内账**，
+全程 `fractions.Fraction` 精确分数、纯标准库，复用既有 `fractional_lp` 单纯形
+与 `framing` 的分片/校验思路，不改动原光路调度任何模块。
+
+- **登记席（`voucher_model.py` / `voucher_registry.py`）**：多站碎片按
+  （季别, 券号）归并重建券面，同一张多站重复收妥只登一次；字段冲突或缺片即挂起。
+  重建券逐条核对发券人封存的当季目录；改额度/班别须有目录内**可验替代关系 +
+  完整新券**，旧券随即作废；目录已指定替换件却仍在半途 → 整季先挂账等补件。
+  验过的空目录可清零，缺/未验目录不据此结清。
+- **清算席（`clearing.py`）**：独立收各班盖章停课数（同章号重复只占一次），
+  同季按班别拆券，分出不超票面、班实得不超停课数。公平序为先把最小实得顶到
+  最高、再逐位上提（leximin），允许精确分数；仍有同分再按登记班号取字典序最大。
+- **两种核法互相验算**：
+  - 流网注水 `rational_flow.WaterFill`：券→班二分容量网，带容量下界的 Dinic
+    可行流逐层定公平水位，临界水位由子集最大容量最大流精确给出，并读出卡住班组；
+  - 分层有理 LP `rational_lp.LeximinLP`：每笔券-班分配一个有理变量，辅助变量
+    `t` 做 max-min 分层固定，再按班号次序定型逐券逐班划拨。
+  两核班实得向量必须严格一致，划拨再过一遍硬约束核验，否则报错拒出。
+- **卡住说明与内账**：每个未补足班给出“可用券合计 / 已占 / 残余”或标注已补足；
+  券保留未用余额；办结回执带确定性回执号，同一份再送来只认一次、不二次占用
+  （`outputs/makeup_ledger.json`）。200 个随机有理实例做双核法交叉与 leximin
+  最优性探测（`tests/test_makeup_clearing.py`）。
+- 题面算例落点：基准 4 刻(仅东)+2 刻(三班) → 东4/西1/北1；第一张券完整验为
+  东、西两班 → 三班各 2；北班仅停半刻 → 东4/西3/2/北1/2；另开一季演示同号券
+  双站去重、替代件缺片挂账、补件后结算（含 1/3、2/3 分数停课章）。
+
 ## 四、目录结构
 
 ```
@@ -65,9 +93,15 @@ src/
   scheduler.py                  半双工时隙调度（两方案）
   driver.py                     物理层仿真 + 双独立驱动 + 闭环 ACK 档
   verify.py                     接入台总编排与核验（阶段二）
+  voucher_model.py              补课券/碎片/封存目录/停课章领域模型与分数序列化
+  voucher_registry.py           登记席：碎片重建、目录核对、替代作废、挂账补件
+  rational_flow.py              核法一：有理容量下界流 + 逐层公平注水（leximin）
+  rational_lp.py                核法二：有理变量分层 LP（复用分数单纯形）
+  clearing.py                   清算席：双核法交叉验算、卡住说明、内账与回执幂等
+  makeup_clearing.py            补课券清算窗口主驱动（四季算例落盘）
 tools/make_observations.py      由虚构真值生成区间观测
 tests/                          数值核心自测 + 端到端回归（含门禁测试）
-outputs/                        维护依据、凸包、移交约束、载荷、核验报告
+outputs/                        维护依据、凸包、移交约束、载荷、核验报告、清算内账
 run_all.sh                      一键离线复跑
 ```
 
@@ -79,8 +113,11 @@ run_all.sh                      一键离线复跑
 python3 tools/make_observations.py
 python3 src/patrol_analysis.py
 python3 src/verify.py
+python3 src/access_desk_check.py
+python3 src/makeup_clearing.py
 python3 tests/test_lp_core.py
 python3 tests/test_end_to_end.py
+python3 tests/test_makeup_clearing.py
 ```
 
 ## 六、关键结论（一次复跑的代表性输出）

@@ -1,0 +1,1284 @@
+{
+  "S2026Q1": {
+    "registration": {
+      "season": "S2026Q1",
+      "catalog_verified": true,
+      "catalog_empty": false,
+      "registered": [
+        {
+          "teacher": "师甲",
+          "season": "S2026Q1",
+          "serial": "V1",
+          "classes": [
+            "东"
+          ],
+          "total": "4",
+          "face_digest": "1f86078d31a13ad7e20e754dc7c47fed6fbd23a1ba8273d75f0411d961be6a56",
+          "source_stations": [
+            "东站"
+          ],
+          "fragment_count": 1,
+          "superseded": false,
+          "note": "由 1 站 ['东站'] 的 1 片重建"
+        },
+        {
+          "teacher": "师乙",
+          "season": "S2026Q1",
+          "serial": "V2",
+          "classes": [
+            "东",
+            "西",
+            "北"
+          ],
+          "total": "2",
+          "face_digest": "32fc45e2340ba97a7f8d8d19d7e83b2eeab08345621e9ffa9eb1353610071810",
+          "source_stations": [
+            "北站",
+            "西站"
+          ],
+          "fragment_count": 2,
+          "superseded": false,
+          "note": "由 2 站 ['北站', '西站'] 的 2 片重建"
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "audit": [
+        "S2026Q1/V1: 登记 1 片/1 站，券面核对目录通过",
+        "S2026Q1/V2: 登记 2 片/2 站，券面核对目录通过"
+      ]
+    },
+    "outage": {
+      "season": "S2026Q1",
+      "seals": [
+        {
+          "season": "S2026Q1",
+          "cls": "东",
+          "hours": "4",
+          "seal_id": "O-E-1",
+          "station": "东"
+        },
+        {
+          "season": "S2026Q1",
+          "cls": "北",
+          "hours": "4",
+          "seal_id": "O-N-1",
+          "station": "北"
+        },
+        {
+          "season": "S2026Q1",
+          "cls": "西",
+          "hours": "4",
+          "seal_id": "O-W-1",
+          "station": "西"
+        }
+      ],
+      "duplicate_seal_ids": [
+        "O-W-1"
+      ],
+      "class_hours": {
+        "东": "4",
+        "西": "4",
+        "北": "4"
+      }
+    },
+    "clearing": {
+      "season": "S2026Q1",
+      "class_order": [
+        "东",
+        "西",
+        "北"
+      ],
+      "class_received": {
+        "东": "4",
+        "西": "1",
+        "北": "1"
+      },
+      "received_vector_sorted": [
+        "1",
+        "1",
+        "4"
+      ],
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "4",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "西",
+          "hours": "1",
+          "teacher": "师乙"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "1",
+          "teacher": "师乙"
+        }
+      ],
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      },
+      "class_lines": [
+        {
+          "class": "东",
+          "outage_hours": "4",
+          "received": "4",
+          "filled": true,
+          "why_not_more": "该班停课数已补足"
+        },
+        {
+          "class": "西",
+          "outage_hours": "4",
+          "received": "1",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        },
+        {
+          "class": "北",
+          "outage_hours": "4",
+          "received": "1",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        }
+      ],
+      "flow_method": {
+        "rounds": [
+          {
+            "water_level": "1",
+            "increment": "1",
+            "active_before": [
+              "东",
+              "西",
+              "北"
+            ],
+            "frozen_now": [
+              "北",
+              "西"
+            ],
+            "levels_after": {
+              "东": "1",
+              "西": "1",
+              "北": "1"
+            },
+            "bottlenecks": [
+              {
+                "kind": "voucher_capacity_tight",
+                "classes": [
+                  "西",
+                  "北"
+                ],
+                "vouchers": [
+                  {
+                    "voucher": "V2",
+                    "total": "2",
+                    "eligible_classes": [
+                      "东",
+                      "西",
+                      "北"
+                    ],
+                    "residual": "0"
+                  }
+                ],
+                "available_total": "2",
+                "occupied_by_frozen_classes": "0",
+                "residual_total": "0",
+                "demand_at_level": "2",
+                "note": "探针证明这些班再抬高即不可行：可用券已在当前水位分尽"
+              }
+            ]
+          },
+          {
+            "water_level": "4",
+            "increment": "3",
+            "active_before": [
+              "东"
+            ],
+            "frozen_now": [
+              "东"
+            ],
+            "levels_after": {
+              "东": "4",
+              "西": "1",
+              "北": "1"
+            },
+            "bottlenecks": [
+              {
+                "kind": "class_cap_full",
+                "class": "东",
+                "outage_hours": "4",
+                "occupied": "4",
+                "note": "该班停课数已补足，不能再收"
+              }
+            ]
+          }
+        ]
+      },
+      "lp_method": {
+        "layers": [
+          {
+            "water_level": "1",
+            "frozen_now": [
+              "西",
+              "北"
+            ],
+            "support_upper_bounds": {
+              "东": "4",
+              "西": "1",
+              "北": "1"
+            }
+          },
+          {
+            "water_level": "4",
+            "frozen_now": [
+              "东"
+            ],
+            "support_upper_bounds": {
+              "东": "4"
+            }
+          }
+        ]
+      },
+      "cross_check": {
+        "levels_match": true,
+        "flow_levels": {
+          "东": "4",
+          "西": "1",
+          "北": "1"
+        },
+        "lp_levels": {
+          "东": "4",
+          "西": "1",
+          "北": "1"
+        },
+        "constraint_violations": []
+      },
+      "receipt": {
+        "first": {
+          "receipt_id": "RCP-S2026Q1-0a8afd61e2",
+          "duplicate": true,
+          "note": "同一份办结回执已受理，未二次占用券额"
+        },
+        "replay": {
+          "receipt_id": "RCP-S2026Q1-0a8afd61e2",
+          "duplicate": true,
+          "note": "同一份办结回执已受理，未二次占用券额"
+        }
+      }
+    }
+  },
+  "S2026Q1R": {
+    "registration": {
+      "season": "S2026Q1R",
+      "catalog_verified": true,
+      "catalog_empty": false,
+      "registered": [
+        {
+          "teacher": "师甲",
+          "season": "S2026Q1R",
+          "serial": "V1",
+          "classes": [
+            "东",
+            "西"
+          ],
+          "total": "4",
+          "face_digest": "27361ec7daf6bde3da82b5043f401fd21d70de4c534b546a2b3798015634bf49",
+          "source_stations": [
+            "东站"
+          ],
+          "fragment_count": 1,
+          "superseded": false,
+          "note": "由 1 站 ['东站'] 的 1 片重建"
+        },
+        {
+          "teacher": "师乙",
+          "season": "S2026Q1R",
+          "serial": "V2",
+          "classes": [
+            "东",
+            "西",
+            "北"
+          ],
+          "total": "2",
+          "face_digest": "26fd85d7279621ba0c019db9de76a32be8d04297d2590adad9f098256117c399",
+          "source_stations": [
+            "西站"
+          ],
+          "fragment_count": 1,
+          "superseded": false,
+          "note": "由 1 站 ['西站'] 的 1 片重建"
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "audit": [
+        "S2026Q1R/V1: 登记 1 片/1 站，券面核对目录通过",
+        "S2026Q1R/V2: 登记 1 片/1 站，券面核对目录通过"
+      ]
+    },
+    "outage": {
+      "season": "S2026Q1R",
+      "seals": [
+        {
+          "season": "S2026Q1R",
+          "cls": "东",
+          "hours": "4",
+          "seal_id": "O-E-1",
+          "station": "东"
+        },
+        {
+          "season": "S2026Q1R",
+          "cls": "北",
+          "hours": "4",
+          "seal_id": "O-N-1",
+          "station": "北"
+        },
+        {
+          "season": "S2026Q1R",
+          "cls": "西",
+          "hours": "4",
+          "seal_id": "O-W-1",
+          "station": "西"
+        }
+      ],
+      "duplicate_seal_ids": [],
+      "class_hours": {
+        "东": "4",
+        "西": "4",
+        "北": "4"
+      }
+    },
+    "clearing": {
+      "season": "S2026Q1R",
+      "class_order": [
+        "东",
+        "西",
+        "北"
+      ],
+      "class_received": {
+        "东": "2",
+        "西": "2",
+        "北": "2"
+      },
+      "received_vector_sorted": [
+        "2",
+        "2",
+        "2"
+      ],
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "2",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V1",
+          "class": "西",
+          "hours": "2",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "2",
+          "teacher": "师乙"
+        }
+      ],
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      },
+      "class_lines": [
+        {
+          "class": "东",
+          "outage_hours": "4",
+          "received": "2",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        },
+        {
+          "class": "西",
+          "outage_hours": "4",
+          "received": "2",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        },
+        {
+          "class": "北",
+          "outage_hours": "4",
+          "received": "2",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        }
+      ],
+      "flow_method": {
+        "rounds": [
+          {
+            "water_level": "2",
+            "increment": "2",
+            "active_before": [
+              "东",
+              "西",
+              "北"
+            ],
+            "frozen_now": [
+              "东",
+              "北",
+              "西"
+            ],
+            "levels_after": {
+              "东": "2",
+              "西": "2",
+              "北": "2"
+            },
+            "bottlenecks": [
+              {
+                "kind": "voucher_capacity_tight",
+                "classes": [
+                  "东",
+                  "西",
+                  "北"
+                ],
+                "vouchers": [
+                  {
+                    "voucher": "V1",
+                    "total": "4",
+                    "eligible_classes": [
+                      "东",
+                      "西"
+                    ],
+                    "residual": "0"
+                  },
+                  {
+                    "voucher": "V2",
+                    "total": "2",
+                    "eligible_classes": [
+                      "东",
+                      "西",
+                      "北"
+                    ],
+                    "residual": "0"
+                  }
+                ],
+                "available_total": "6",
+                "occupied_by_frozen_classes": "0",
+                "residual_total": "0",
+                "demand_at_level": "6",
+                "note": "探针证明这些班再抬高即不可行：可用券已在当前水位分尽"
+              }
+            ]
+          }
+        ]
+      },
+      "lp_method": {
+        "layers": [
+          {
+            "water_level": "2",
+            "frozen_now": [
+              "东",
+              "西",
+              "北"
+            ],
+            "support_upper_bounds": {
+              "东": "2",
+              "西": "2",
+              "北": "2"
+            }
+          }
+        ]
+      },
+      "cross_check": {
+        "levels_match": true,
+        "flow_levels": {
+          "东": "2",
+          "西": "2",
+          "北": "2"
+        },
+        "lp_levels": {
+          "东": "2",
+          "西": "2",
+          "北": "2"
+        },
+        "constraint_violations": []
+      }
+    }
+  },
+  "S2026Q1H": {
+    "registration": {
+      "season": "S2026Q1H",
+      "catalog_verified": true,
+      "catalog_empty": false,
+      "registered": [
+        {
+          "teacher": "师甲",
+          "season": "S2026Q1H",
+          "serial": "V1",
+          "classes": [
+            "东"
+          ],
+          "total": "4",
+          "face_digest": "540a85937bd8eb99dfa24cfb3ede2b42ba1d882f812242c17d6b975687a4c886",
+          "source_stations": [
+            "东站"
+          ],
+          "fragment_count": 1,
+          "superseded": false,
+          "note": "由 1 站 ['东站'] 的 1 片重建"
+        },
+        {
+          "teacher": "师乙",
+          "season": "S2026Q1H",
+          "serial": "V2",
+          "classes": [
+            "东",
+            "西",
+            "北"
+          ],
+          "total": "2",
+          "face_digest": "517909b3590518d77a5f1ebc4f729d9626258363bdf8f7b1f7156d8166196615",
+          "source_stations": [
+            "西站"
+          ],
+          "fragment_count": 1,
+          "superseded": false,
+          "note": "由 1 站 ['西站'] 的 1 片重建"
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "audit": [
+        "S2026Q1H/V1: 登记 1 片/1 站，券面核对目录通过",
+        "S2026Q1H/V2: 登记 1 片/1 站，券面核对目录通过"
+      ]
+    },
+    "outage": {
+      "season": "S2026Q1H",
+      "seals": [
+        {
+          "season": "S2026Q1H",
+          "cls": "东",
+          "hours": "4",
+          "seal_id": "O-E-1",
+          "station": "东"
+        },
+        {
+          "season": "S2026Q1H",
+          "cls": "北",
+          "hours": "1/2",
+          "seal_id": "O-N-1",
+          "station": "北"
+        },
+        {
+          "season": "S2026Q1H",
+          "cls": "西",
+          "hours": "4",
+          "seal_id": "O-W-1",
+          "station": "西"
+        }
+      ],
+      "duplicate_seal_ids": [],
+      "class_hours": {
+        "东": "4",
+        "西": "4",
+        "北": "1/2"
+      }
+    },
+    "clearing": {
+      "season": "S2026Q1H",
+      "class_order": [
+        "东",
+        "西",
+        "北"
+      ],
+      "class_received": {
+        "东": "4",
+        "西": "3/2",
+        "北": "1/2"
+      },
+      "received_vector_sorted": [
+        "1/2",
+        "3/2",
+        "4"
+      ],
+      "transfers": [
+        {
+          "voucher": "V1",
+          "class": "东",
+          "hours": "4",
+          "teacher": "师甲"
+        },
+        {
+          "voucher": "V2",
+          "class": "西",
+          "hours": "3/2",
+          "teacher": "师乙"
+        },
+        {
+          "voucher": "V2",
+          "class": "北",
+          "hours": "1/2",
+          "teacher": "师乙"
+        }
+      ],
+      "voucher_leftover": {
+        "V1": "0",
+        "V2": "0"
+      },
+      "class_lines": [
+        {
+          "class": "东",
+          "outage_hours": "4",
+          "received": "4",
+          "filled": true,
+          "why_not_more": "该班停课数已补足"
+        },
+        {
+          "class": "西",
+          "outage_hours": "4",
+          "received": "3/2",
+          "filled": false,
+          "why_not_more": "见分层卡住证据：可用券容量在当前水位分尽"
+        },
+        {
+          "class": "北",
+          "outage_hours": "1/2",
+          "received": "1/2",
+          "filled": true,
+          "why_not_more": "该班停课数已补足"
+        }
+      ],
+      "flow_method": {
+        "rounds": [
+          {
+            "water_level": "1/2",
+            "increment": "1/2",
+            "active_before": [
+              "东",
+              "西",
+              "北"
+            ],
+            "frozen_now": [
+              "北"
+            ],
+            "levels_after": {
+              "东": "1/2",
+              "西": "1/2",
+              "北": "1/2"
+            },
+            "bottlenecks": [
+              {
+                "kind": "class_cap_full",
+                "class": "北",
+                "outage_hours": "1/2",
+                "occupied": "1/2",
+                "note": "该班停课数已补足，不能再收"
+              }
+            ]
+          },
+          {
+            "water_level": "3/2",
+            "increment": "1",
+            "active_before": [
+              "东",
+              "西"
+            ],
+            "frozen_now": [
+              "西"
+            ],
+            "levels_after": {
+              "东": "3/2",
+              "西": "3/2",
+              "北": "1/2"
+            },
+            "bottlenecks": [
+              {
+                "kind": "voucher_capacity_tight",
+                "classes": [
+                  "西"
+                ],
+                "vouchers": [
+                  {
+                    "voucher": "V2",
+                    "total": "2",
+                    "eligible_classes": [
+                      "东",
+                      "西",
+                      "北"
+                    ],
+                    "residual": "0"
+                  }
+                ],
+                "available_total": "2",
+                "occupied_by_frozen_classes": "1/2",
+                "residual_total": "0",
+                "demand_at_level": "3/2",
+                "note": "探针证明这些班再抬高即不可行：可用券已在当前水位分尽"
+              }
+            ]
+          },
+          {
+            "water_level": "4",
+            "increment": "5/2",
+            "active_before": [
+              "东"
+            ],
+            "frozen_now": [
+              "东"
+            ],
+            "levels_after": {
+              "东": "4",
+              "西": "3/2",
+              "北": "1/2"
+            },
+            "bottlenecks": [
+              {
+                "kind": "class_cap_full",
+                "class": "东",
+                "outage_hours": "4",
+                "occupied": "4",
+                "note": "该班停课数已补足，不能再收"
+              }
+            ]
+          }
+        ]
+      },
+      "lp_method": {
+        "layers": [
+          {
+            "water_level": "1/2",
+            "frozen_now": [
+              "北"
+            ],
+            "support_upper_bounds": {
+              "东": "4",
+              "西": "3/2",
+              "北": "1/2"
+            }
+          },
+          {
+            "water_level": "3/2",
+            "frozen_now": [
+              "西"
+            ],
+            "support_upper_bounds": {
+              "东": "4",
+              "西": "3/2"
+            }
+          },
+          {
+            "water_level": "4",
+            "frozen_now": [
+              "东"
+            ],
+            "support_upper_bounds": {
+              "东": "4"
+            }
+          }
+        ]
+      },
+      "cross_check": {
+        "levels_match": true,
+        "flow_levels": {
+          "东": "4",
+          "西": "3/2",
+          "北": "1/2"
+        },
+        "lp_levels": {
+          "东": "4",
+          "西": "3/2",
+          "北": "1/2"
+        },
+        "constraint_violations": []
+      }
+    }
+  },
+  "S2026Q2": {
+    "stage_a": {
+      "registration": {
+        "season": "S2026Q2",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q2",
+            "serial": "V1",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "3",
+            "face_digest": "1e9d7f46871e3c28f04b2cb0cc3c9a0a42943d9b4341b6fa410606b5d86a709c",
+            "source_stations": [
+              "东站",
+              "西站"
+            ],
+            "fragment_count": 2,
+            "superseded": false,
+            "note": "由 2 站 ['东站', '西站'] 的 2 片重建"
+          }
+        ],
+        "pending": [
+          {
+            "identity": [
+              "S2026Q2",
+              "V2"
+            ],
+            "reason": "awaiting_replacement",
+            "fragment_count": 1,
+            "stations": [
+              "西站"
+            ],
+            "detail": "目录指定替换件 V3 尚在半途"
+          },
+          {
+            "identity": [
+              "S2026Q2",
+              "V3"
+            ],
+            "reason": "incomplete_fragments",
+            "fragment_count": 1,
+            "stations": [
+              "北站"
+            ],
+            "detail": "券面缺片，缺字段: classes,total"
+          }
+        ],
+        "rejected": [],
+        "audit": [
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "('S2026Q2', 'V3'): 目录在册但本季无碎片到达，不登记",
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "S2026Q2/V2: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q2/V3: 登记 3 片/1 站，券面核对目录通过",
+          "S2026Q2/V2: 被 V3 替代作废"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q2",
+        "seals": [
+          {
+            "season": "S2026Q2",
+            "cls": "东",
+            "hours": "2",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "1/3",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "西",
+            "hours": "2",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [
+          "O-N-1"
+        ],
+        "class_hours": {
+          "东": "2",
+          "西": "2",
+          "北": "1/3"
+        }
+      }
+    },
+    "stage_b": {
+      "registration": {
+        "season": "S2026Q2",
+        "catalog_verified": true,
+        "catalog_empty": false,
+        "registered": [
+          {
+            "teacher": "师甲",
+            "season": "S2026Q2",
+            "serial": "V1",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "3",
+            "face_digest": "1e9d7f46871e3c28f04b2cb0cc3c9a0a42943d9b4341b6fa410606b5d86a709c",
+            "source_stations": [
+              "东站",
+              "西站"
+            ],
+            "fragment_count": 2,
+            "superseded": false,
+            "note": "由 2 站 ['东站', '西站'] 的 2 片重建"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q2",
+            "serial": "V2",
+            "classes": [
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "302aa7524dc169d72b12612a416544111c72af320103f17caf4bd8515efc0e3d",
+            "source_stations": [
+              "西站"
+            ],
+            "fragment_count": 1,
+            "superseded": true,
+            "note": "被 V3 按目录可验替代关系顶替"
+          },
+          {
+            "teacher": "师乙",
+            "season": "S2026Q2",
+            "serial": "V3",
+            "classes": [
+              "东",
+              "西",
+              "北"
+            ],
+            "total": "2",
+            "face_digest": "9e80e21a51336038febeaa4de25b964eb30be1dbd47b0e63967cd35b2094a076",
+            "source_stations": [
+              "北站"
+            ],
+            "fragment_count": 3,
+            "superseded": false,
+            "note": "由 1 站 ['北站'] 的 3 片重建"
+          }
+        ],
+        "pending": [],
+        "rejected": [],
+        "audit": [
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "('S2026Q2', 'V3'): 目录在册但本季无碎片到达，不登记",
+          "S2026Q2/V1: 登记 2 片/2 站，券面核对目录通过",
+          "S2026Q2/V2: 登记 1 片/1 站，券面核对目录通过",
+          "S2026Q2/V3: 登记 3 片/1 站，券面核对目录通过",
+          "S2026Q2/V2: 被 V3 替代作废"
+        ]
+      },
+      "outage": {
+        "season": "S2026Q2",
+        "seals": [
+          {
+            "season": "S2026Q2",
+            "cls": "东",
+            "hours": "2",
+            "seal_id": "O-E-1",
+            "station": "东"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "1/3",
+            "seal_id": "O-N-1",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "北",
+            "hours": "2/3",
+            "seal_id": "O-N-2",
+            "station": "北"
+          },
+          {
+            "season": "S2026Q2",
+            "cls": "西",
+            "hours": "2",
+            "seal_id": "O-W-1",
+            "station": "西"
+          }
+        ],
+        "duplicate_seal_ids": [
+          "O-N-1"
+        ],
+        "class_hours": {
+          "东": "2",
+          "西": "2",
+          "北": "1"
+        }
+      },
+      "clearing": {
+        "season": "S2026Q2",
+        "class_order": [
+          "东",
+          "西",
+          "北"
+        ],
+        "class_received": {
+          "东": "2",
+          "西": "2",
+          "北": "1"
+        },
+        "received_vector_sorted": [
+          "1",
+          "2",
+          "2"
+        ],
+        "transfers": [
+          {
+            "voucher": "V1",
+            "class": "东",
+            "hours": "2",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V1",
+            "class": "西",
+            "hours": "1",
+            "teacher": "师甲"
+          },
+          {
+            "voucher": "V3",
+            "class": "西",
+            "hours": "1",
+            "teacher": "师乙"
+          },
+          {
+            "voucher": "V3",
+            "class": "北",
+            "hours": "1",
+            "teacher": "师乙"
+          }
+        ],
+        "voucher_leftover": {
+          "V1": "0",
+          "V3": "0"
+        },
+        "class_lines": [
+          {
+            "class": "东",
+            "outage_hours": "2",
+            "received": "2",
+            "filled": true,
+            "why_not_more": "该班停课数已补足"
+          },
+          {
+            "class": "西",
+            "outage_hours": "2",
+            "received": "2",
+            "filled": true,
+            "why_not_more": "该班停课数已补足"
+          },
+          {
+            "class": "北",
+            "outage_hours": "1",
+            "received": "1",
+            "filled": true,
+            "why_not_more": "该班停课数已补足"
+          }
+        ],
+        "flow_method": {
+          "rounds": [
+            {
+              "water_level": "1",
+              "increment": "1",
+              "active_before": [
+                "东",
+                "西",
+                "北"
+              ],
+              "frozen_now": [
+                "北"
+              ],
+              "levels_after": {
+                "东": "1",
+                "西": "1",
+                "北": "1"
+              },
+              "bottlenecks": [
+                {
+                  "kind": "class_cap_full",
+                  "class": "北",
+                  "outage_hours": "1",
+                  "occupied": "1",
+                  "note": "该班停课数已补足，不能再收"
+                }
+              ]
+            },
+            {
+              "water_level": "2",
+              "increment": "1",
+              "active_before": [
+                "东",
+                "西"
+              ],
+              "frozen_now": [
+                "东",
+                "西"
+              ],
+              "levels_after": {
+                "东": "2",
+                "西": "2",
+                "北": "1"
+              },
+              "bottlenecks": [
+                {
+                  "kind": "class_cap_full",
+                  "class": "东",
+                  "outage_hours": "2",
+                  "occupied": "2",
+                  "note": "该班停课数已补足，不能再收"
+                },
+                {
+                  "kind": "class_cap_full",
+                  "class": "西",
+                  "outage_hours": "2",
+                  "occupied": "2",
+                  "note": "该班停课数已补足，不能再收"
+                }
+              ]
+            }
+          ]
+        },
+        "lp_method": {
+          "layers": [
+            {
+              "water_level": "1",
+              "frozen_now": [
+                "北"
+              ],
+              "support_upper_bounds": {
+                "东": "2",
+                "西": "2",
+                "北": "1"
+              }
+            },
+            {
+              "water_level": "2",
+              "frozen_now": [
+                "东",
+                "西"
+              ],
+              "support_upper_bounds": {
+                "东": "2",
+                "西": "2"
+              }
+            }
+          ]
+        },
+        "cross_check": {
+          "levels_match": true,
+          "flow_levels": {
+            "东": "2",
+            "西": "2",
+            "北": "1"
+          },
+          "lp_levels": {
+            "东": "2",
+            "西": "2",
+            "北": "1"
+          },
+          "constraint_violations": []
+        },
+        "receipt": {
+          "first": {
+            "receipt_id": "RCP-S2026Q2-7f289a48ac",
+            "duplicate": true,
+            "note": "同一份办结回执已受理，未二次占用券额"
+          },
+          "replay": {
+            "receipt_id": "RCP-S2026Q2-7f289a48ac",
+            "duplicate": true,
+            "note": "同一份办结回执已受理，未二次占用券额"
+          }
+        }
+      }
+    }
+  },
+  "S2026Q3-EMPTY": {
+    "registration": {
+      "season": "S2026Q3-EMPTY",
+      "catalog_verified": true,
+      "catalog_empty": true,
+      "registered": [],
+      "pending": [],
+      "rejected": [
+        {
+          "identity": [
+            "S2026Q3-EMPTY",
+            "VX"
+          ],
+          "reason": "封存目录为空（已验），传来的券无目录条目，清零拒收"
+        }
+      ],
+      "audit": [
+        "S2026Q3-EMPTY: 验过空目录，登记清零"
+      ]
+    },
+    "outage": {
+      "season": "S2026Q3-EMPTY",
+      "seals": [
+        {
+          "season": "S2026Q3-EMPTY",
+          "cls": "东",
+          "hours": "1",
+          "seal_id": "O-E-9",
+          "station": "东"
+        }
+      ],
+      "duplicate_seal_ids": [],
+      "class_hours": {
+        "东": "1",
+        "西": "0",
+        "北": "0"
+      }
+    },
+    "clearing": null
+  },
+  "S2026Q3-NOCAT": {
+    "registration": {
+      "season": "S2026Q3-NOCAT",
+      "catalog_verified": false,
+      "catalog_empty": false,
+      "registered": [],
+      "pending": [
+        {
+          "identity": [
+            "S2026Q3-NOCAT",
+            "V1"
+          ],
+          "reason": "catalog_missing_or_unverified",
+          "fragment_count": 1,
+          "stations": [
+            "东站"
+          ],
+          "detail": "等待可核对的封存目录"
+        }
+      ],
+      "rejected": [],
+      "audit": [
+        "S2026Q3-NOCAT: 缺已验目录，全部券挂起，不结清"
+      ]
+    },
+    "outage": {
+      "season": "S2026Q3-NOCAT",
+      "seals": [
+        {
+          "season": "S2026Q3-NOCAT",
+          "cls": "东",
+          "hours": "1",
+          "seal_id": "O-E-1",
+          "station": "东"
+        }
+      ],
+      "duplicate_seal_ids": [],
+      "class_hours": {
+        "东": "1",
+        "西": "0",
+        "北": "0"
+      }
+    },
+    "clearing": null
+  }
+}

@@ -24,8 +24,13 @@ echo "== 3b/4 接入台用移交半平面独立重建复核 =="
 python3 src/access_desk_check.py
 
 echo
+echo "== 3c/4 补课券清算窗口：登记/挂账/补件 + 双核法公平清算 =="
+python3 src/makeup_clearing.py
+
+echo
 echo "== 4/4 端到端回归断言 =="
 python3 tests/test_end_to_end.py
+python3 tests/test_makeup_clearing.py
 
 echo
 echo "全部完成。产物见 outputs/ ："

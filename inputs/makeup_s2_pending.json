@@ -1,0 +1,27 @@
+{
+  "season": "S2026Q2",
+  "class_order": ["东", "西", "北"],
+  "note": "阶段A：V1 两站同号重复收妥（只登一次）；目录指定 V3 替换 V2，但 V3 只到一片（缺班别/总刻），整季先挂账；另含不足一刻的停课章 1/3、2/3。",
+  "fragments": [
+    {"season": "S2026Q2", "serial": "V1", "teacher": "师甲", "classes": ["东", "西", "北"], "total": "3", "station": "东站", "piece_id": "V1-a"},
+    {"season": "S2026Q2", "serial": "V1", "teacher": "师甲", "classes": ["东", "西", "北"], "total": "3", "station": "西站", "piece_id": "V1-b"},
+    {"season": "S2026Q2", "serial": "V2", "teacher": "师乙", "classes": ["西", "北"], "total": "2", "station": "西站", "piece_id": "V2-a"},
+    {"season": "S2026Q2", "serial": "V3", "teacher": "师乙", "classes": null, "total": null, "station": "北站", "piece_id": "V3-a-missing"}
+  ],
+  "catalog": {
+    "season": "S2026Q2",
+    "verified": true,
+    "is_empty": false,
+    "entries": [
+      {"teacher": "师甲", "season": "S2026Q2", "serial": "V1", "classes": ["东", "西", "北"], "total": "3", "replaces": [], "pending_replacement_serial": ""},
+      {"teacher": "师乙", "season": "S2026Q2", "serial": "V2", "classes": ["西", "北"], "total": "2", "replaces": [], "pending_replacement_serial": "V3"},
+      {"teacher": "师乙", "season": "S2026Q2", "serial": "V3", "classes": ["东", "西", "北"], "total": "2", "replaces": ["S2026Q2", "V2"], "pending_replacement_serial": ""}
+    ]
+  },
+  "outage_seals": [
+    {"season": "S2026Q2", "cls": "东", "hours": "2", "seal_id": "O-E-1", "station": "东"},
+    {"season": "S2026Q2", "cls": "西", "hours": "2", "seal_id": "O-W-1", "station": "西"},
+    {"season": "S2026Q2", "cls": "北", "hours": "1/3", "seal_id": "O-N-1", "station": "北"},
+    {"season": "S2026Q2", "cls": "北", "hours": "1/3", "seal_id": "O-N-1", "station": "北补投"}
+  ]
+}

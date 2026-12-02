@@ -1,0 +1,12 @@
+{
+  "season": "S2026Q3-EMPTY",
+  "class_order": ["东", "西", "北"],
+  "note": "验过的空目录：即使有碎片传到，也据目录清零；停课章仍独立登记但无券可拨。",
+  "fragments": [
+    {"season": "S2026Q3-EMPTY", "serial": "VX", "teacher": "师丙", "classes": ["东"], "total": "1", "station": "东站", "piece_id": "VX-a"}
+  ],
+  "catalog": {"season": "S2026Q3-EMPTY", "verified": true, "is_empty": true, "entries": []},
+  "outage_seals": [
+    {"season": "S2026Q3-EMPTY", "cls": "东", "hours": "1", "seal_id": "O-E-9", "station": "东"}
+  ]
+}

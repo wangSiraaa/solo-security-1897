@@ -1,0 +1,12 @@
+{
+  "season": "S2026Q2",
+  "note": "阶段B：V3 补件到齐（完整新券，目录替代关系可验），V2 作废；北班再补一枚 2/3 停课章（不同章号，累加后北停 1 刻）。",
+  "extra_fragments": [
+    {"season": "S2026Q2", "serial": "V3", "teacher": "师乙", "classes": ["东", "西", "北"], "total": "2", "station": "北站", "piece_id": "V3-b"},
+    {"season": "S2026Q2", "serial": "V3", "teacher": "师乙", "classes": ["东", "西", "北"], "total": "2", "station": "北站", "piece_id": "V3-c"}
+  ],
+  "extra_outage_seals": [
+    {"season": "S2026Q2", "cls": "北", "hours": "2/3", "seal_id": "O-N-2", "station": "北"}
+  ],
+  "expect": {"东": "2", "西": "2", "北": "1"}
+}

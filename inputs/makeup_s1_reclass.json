@@ -1,0 +1,24 @@
+{
+  "season": "S2026Q1R",
+  "class_order": ["东", "西", "北"],
+  "note": "反事实：完整验出的第一张券其实准给东、西两班（额度同为四刻）",
+  "fragments": [
+    {"season": "S2026Q1R", "serial": "V1", "teacher": "师甲", "classes": ["东", "西"], "total": "4", "station": "东站", "piece_id": "V1-a"},
+    {"season": "S2026Q1R", "serial": "V2", "teacher": "师乙", "classes": ["东", "西", "北"], "total": "2", "station": "西站", "piece_id": "V2-a"}
+  ],
+  "catalog": {
+    "season": "S2026Q1R",
+    "verified": true,
+    "is_empty": false,
+    "entries": [
+      {"teacher": "师甲", "season": "S2026Q1R", "serial": "V1", "classes": ["东", "西"], "total": "4", "replaces": [], "pending_replacement_serial": ""},
+      {"teacher": "师乙", "season": "S2026Q1R", "serial": "V2", "classes": ["东", "西", "北"], "total": "2", "replaces": [], "pending_replacement_serial": ""}
+    ]
+  },
+  "outage_seals": [
+    {"season": "S2026Q1R", "cls": "东", "hours": "4", "seal_id": "O-E-1", "station": "东"},
+    {"season": "S2026Q1R", "cls": "西", "hours": "4", "seal_id": "O-W-1", "station": "西"},
+    {"season": "S2026Q1R", "cls": "北", "hours": "4", "seal_id": "O-N-1", "station": "北"}
+  ],
+  "expect": {"东": "2", "西": "2", "北": "2"}
+}
